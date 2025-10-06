@@ -1,0 +1,51 @@
+name: eyesapp
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_launcher_icons: ^0.14.4
+  camera: ^0.10.5+9
+  flutter_tts: ^3.8.5
+  http: ^1.2.2
+  permission_handler: ^11.0.1
+  image_picker: ^1.0.4
+  path_provider: ^2.1.1
+  just_audio: ^0.9.30
+  audioplayers: ^5.2.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# Configuration pour les icônes de l'application
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+  # Remove background for adaptive icons (Android only) - optionnel
+  adaptive_icon_foreground: "assets/logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  # Pour iOS - optionnel
+  ios_icon_has_alpha: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+    - assets/logo1.png
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf  
